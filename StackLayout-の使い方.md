@@ -1,4 +1,5 @@
-StacktLayout は押したすべてのキーを左、もしくは右にアニメーションするレイアウトです。
+StacktLayout は押したすべてのキーを左、もしくは右にアニメーションするレイアウトです。<br>
+KeyTouchView 本体の横幅を変更することができます。
 
 ![StackLayout](https://user-images.githubusercontent.com/75171853/100726428-48c22d80-3408-11eb-956a-2e758ee952e7.png)
 
